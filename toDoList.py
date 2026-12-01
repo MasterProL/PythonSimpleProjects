@@ -1,4 +1,4 @@
-
+# Simple To-Do List Application
 
 def show_menu():
     print("\n--- To-Do-List ---")
@@ -9,6 +9,7 @@ def show_menu():
     print("5. Quit")
 
 
+# Function to view tasks
 
 def view_tasks(tasks):
 
@@ -23,6 +24,7 @@ def view_tasks(tasks):
     
         
     
+# Main function to run the to-do list application
 
 def main():
 
@@ -78,6 +80,9 @@ def main():
             print("Invalid choice. Pick 1 through 5.")
 
 
+
+
+# Entry point of the program
 
 if __name__ == "__main__":
     main()
